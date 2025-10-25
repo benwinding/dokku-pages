@@ -86,11 +86,11 @@ function PushToDokku(giturl, tempDir) {
 
   const remoteBranch = "dokku";
 
-  execTemp("git init -b master");
+  execTemp("git init -b main");
   execTemp("git add .");
   execTemp('git commit -am "Deploy"');
   execTemp(`git remote add ${remoteBranch} ${giturl}`);
-  execTemp(`git push -f ${remoteBranch} master`);
+  execTemp(`git push -f ${remoteBranch} main`);
 }
 
 function HandleNormalStaticServer(tempDir) {
